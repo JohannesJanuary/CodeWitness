@@ -126,7 +126,9 @@
 
     /* ---------- Timeline ---------- */
     #timeline-slot { margin-top: 22px; padding: 18px 20px; }
-    #timeline { color: var(--muted); font-size: 14px; min-height: 56px; display: grid; place-items: center;
+    #timeline { min-height: 56px; }
+    /* Placeholder only; the cheat log's timeline replaces it and gets the full width. */
+    .timeline-placeholder { color: var(--muted); font-size: 14px; min-height: 56px; display: grid; place-items: center;
       border: 1px dashed var(--line); border-radius: 10px; }
 
     /* ---------- Side rail ---------- */
@@ -210,7 +212,7 @@
         <!-- The cheat log's timeline mounts here. See README, "Handoff to the cheat log". -->
         <section id="timeline-slot" class="card">
           <h2 class="label">Timeline</h2>
-          <div id="timeline">Pastes and tab switches will appear here.</div>
+          <div id="timeline"><div class="timeline-placeholder">Pastes and tab switches will appear here.</div></div>
         </section>
       </section>
 
