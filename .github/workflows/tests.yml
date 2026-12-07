@@ -1,8 +1,8 @@
 name: Tests
 on:
   pull_request:
+  # Every branch, so a fork runs the checks on its own branches too.
   push:
-    branches: [main]
 jobs:
   checks:
     # Windows too: the coders' and our own laptops run it, and a Windows-only bug slipped through once.
